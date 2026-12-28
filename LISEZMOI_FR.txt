@@ -1,0 +1,32 @@
+﻿SLAY THE ALICE - TRADUCTION FRANÇAISE (NON OFFICIELLE)
+Version 1.0.1
+
+Traduction de fan, sans lien avec les développeurs ni les éditeurs du jeu.
+Elle a été faite avec l'aide d'une IA, puis relue et testée en jeu.
+Il faut posséder le jeu : aucun de ses fichiers n'est fourni ici.
+
+INSTALLER
+1. Ferme le jeu.
+2. Dans Steam : clic droit sur le jeu > Gérer > Parcourir les fichiers locaux.
+3. Extrais tout le contenu du zip dans ce dossier, à côté de Game.exe.
+4. Double-clique sur installer_fr.bat.
+5. Lance le jeu et choisis « Français » dans les options.
+
+DÉSINSTALLER
+Ferme le jeu et lance desinstaller_fr.bat. Le jeu repasse en anglais.
+
+APRÈS UNE MISE À JOUR DU JEU
+Si le français a disparu, relance installer_fr.bat.
+
+CE QUE FAIT LE MOD
+- Il ajoute un fichier : js/plugins/SlayTheAlice_FR.js
+- Il ajoute une ligne à js/plugins.js. L'original est copié dans
+  js/plugins.js.avant_fr.
+Les sauvegardes ne sont pas touchées.
+
+LIMITES CONNUES
+- La vidéo du retour dans le temps reste en anglais.
+
+Slay the Alice est un jeu de SUZUMIHARA et BARON DU JUVÉNILE.
+Tous les droits sur le jeu appartiennent à leurs auteurs. Cette traduction
+est gratuite et sera retirée s'ils le demandent.
