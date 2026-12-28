@@ -61,3 +61,19 @@ Merci de ne pas la revendre ni la republier ailleurs : partagez plutôt le lien 
 ## Note to the developers
 
 This is a free, unofficial fan translation made out of love for your game. It contains no game files. If you would like it changed or taken down, please open an [issue](../../issues) and it will be done. If you would like to use it in the official game, you are welcome to do so for free.
+
+<p align="center">
+  <img src="images/1.jpg" alt="Menu des options en français" width="32%">
+  <img src="images/2.jpg" alt="Carte" width="32%">
+  <img src="images/3.jpg" alt="La marmelade" width="32%">
+</p>
+<p align="center">
+  <img src="images/4.jpg" alt="Les champs de la Reine" width="32%">
+  <img src="images/5.jpg" alt="La Reine" width="32%">
+  <img src="images/6.jpg" alt="Réponse d'Alice" width="32%">
+</p>
+<p align="center">
+  <img src="images/7.jpg" alt="Cache-cache" width="32%">
+  <img src="images/8.jpg" alt="Le Temps" width="32%">
+  <img src="images/9.jpg" alt="Instinct" width="32%">
+</p>
